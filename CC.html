@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>CV Interactif - RAMI ILIAS</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="CC.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="#about">Mon Curriculum Vitae</a>
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#about">Profil</a></li>
+                <li class="nav-item"><a class="nav-link" href="#skills">Compétences</a></li>
+                <li class="nav-item"><a class="nav-link" href="#experience">Expérience</a></li>
+                <li class="nav-item"><a class="nav-link" href="#projects">Projets</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<section id="about" class="section reveal">
+    <img src="images/336610bd-fbe9-4feb-8818-223b28bd1218.jpg" class="avatar" alt="Photo">
+    <h1>RAMI ILIAS</h1>
+    <p class="subtitle">Développeur Web | Étudiant Programmation Web 2</p>
+</section>
+
+<section id="skills" class="section light reveal">
+    <h2>Compétences</h2>
+
+    <div class="grid">
+        <div class="card">
+            <h4>HTML</h4>
+            <div class="bar"><span style="width:90%"></span></div>
+
+            <h4>CSS</h4>
+            <div class="bar"><span style="width:85%"></span></div>
+
+            <h4>JavaScript</h4>
+            <div class="bar"><span style="width:75%"></span></div>
+        </div>
+    </div>
+</section>
+
+<section id="experience" class="section reveal">
+    <h2>Expérience</h2>
+
+    <div class="timeline">
+        <div class="timeline-item left card">
+            <h4>2025</h4>
+            <p>Projets universitaires</p>
+        </div>
+
+        <div class="timeline-item right card">
+            <h4>2024</h4>
+            <p>Stage Développement Web </p>
+        </div>
+    </div>
+</section>
+
+<section id="projects" class="section light reveal">
+    <h2>Projets</h2>
+
+    <button class="btn mt-3" onclick="toggleProjects()">Afficher / Masquer</button>
+
+    <div id="projectList" class="project-list">
+        <ul>
+            <li>Mini-site E-commerce</li>
+            <li>To-Do List JavaScript</li>
+            <li>Application calculatrice</li>
+        </ul>
+    </div>
+</section>
+
+<footer class="footer">
+    <p>© 2025 - Nom Prénom</p>
+    <div class="social">
+        <a href="https://github.com/irami2749">GitHub</a>
+        <a href="https://fr.linkedin.com/">LinkedIn</a>
+        <a href="i.rami2749@uca.ac.ma">Email</a>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="CC.js" defer></script>
+</body>
+</html>
